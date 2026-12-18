@@ -1,15 +1,18 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useSyncExternalStore } from "react";
 import { useTheme } from "next-themes";
 
-import { SunIcon, MoonIcon } from "@heroicons/react/24/solid";
+import { Moon, Sun } from "lucide-react";
 
 const ThemeChangeBtn = () => {
   const { resolvedTheme, setTheme } = useTheme();
-  const [mounted, setMounted] = useState(false);
-
-  useEffect(() => setMounted(true), []);
+  // false on the server and during hydration, true afterwards
+  const mounted = useSyncExternalStore(
+    () => () => {},
+    () => true,
+    () => false,
+  );
 
   if (!mounted) return null;
   return (
@@ -20,9 +23,9 @@ const ThemeChangeBtn = () => {
       onClick={() => setTheme(resolvedTheme === "dark" ? "light" : "dark")}
     >
       {resolvedTheme === "dark" ? (
-        <SunIcon className="h-5 w-5 text-orange-300" />
+        <Sun className="h-5 w-5 fill-current text-orange-300" />
       ) : (
-        <MoonIcon className="h-5 w-5 text-slate-800" />
+        <Moon className="h-5 w-5 fill-current text-slate-800" />
       )}
     </button>
   );

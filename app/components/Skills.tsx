@@ -43,16 +43,16 @@ const Skills = () => {
     >
       {/* Header */}
       <div className="flex flex-col items-center pb-6 mb-4 w-full px-4">
-        <h2 className="text-2xl sm:text-4xl font-bold text-[#040c2c] dark:text-slate-300 animate__animated animate__fadeInDown animate__faster">
+        <h2 className="text-2xl sm:text-4xl font-bold text-[#040c2c] dark:text-slate-300 animate-fade-in-down">
           My Stack
         </h2>
         <p
-          className="text-sm sm:text-lg font-sans text-slate-500 dark:text-slate-400 mt-1 text-center animate__animated animate__fadeIn"
+          className="text-sm sm:text-lg font-sans text-slate-500 dark:text-slate-400 mt-1 text-center animate-fade-in"
           style={{ animationDelay: "0.2s" }}
         >
           Always open to learn new technologies and skills
         </p>
-        <div className="mt-4 h-px w-24 bg-gradient-to-r from-transparent via-slate-400 to-transparent dark:via-slate-500" />
+        <div className="mt-4 h-px w-24 bg-linear-to-r from-transparent via-slate-400 to-transparent dark:via-slate-500" />
       </div>
 
       {/* Skill groups */}

@@ -19,16 +19,16 @@ const About = () => {
     <div className="about bg-white dark:bg-[#111111] py-12 px-5" id="about">
       <div className="container mx-auto">
         <div className="flex flex-col pb-6 mb-10">
-          <h2 className="text-2xl lg:text-4xl font-bold text-[#040c2c] dark:text-slate-300 animate__animated animate__fadeInDown animate__faster">
+          <h2 className="text-2xl lg:text-4xl font-bold text-[#040c2c] dark:text-slate-300 animate-fade-in-down">
             About Me
           </h2>
           <p
-            className="text-sm sm:text-lg font-sans text-slate-500 dark:text-slate-400 mt-1 animate__animated animate__fadeIn"
+            className="text-sm sm:text-lg font-sans text-slate-500 dark:text-slate-400 mt-1 animate-fade-in"
             style={{ animationDelay: "0.2s" }}
           >
             Senior Software Engineer
           </p>
-          <div className="mt-4 h-px w-24 bg-gradient-to-r from-slate-400 via-slate-300 to-transparent dark:from-slate-500 dark:via-slate-600 dark:to-transparent" />
+          <div className="mt-4 h-px w-24 bg-linear-to-r from-slate-400 via-slate-300 to-transparent dark:from-slate-500 dark:via-slate-600 dark:to-transparent" />
         </div>
 
         <div className="flex flex-col md:flex-row">

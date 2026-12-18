@@ -64,7 +64,7 @@ const StatCard = ({
 
   return (
     <div
-      className="flex flex-col items-center text-center px-6 py-8 animate__animated animate__fadeInUp"
+      className="flex flex-col items-center text-center px-6 py-8 animate-fade-in-up"
       style={{ animationDelay: `${index * 0.12}s`, animationFillMode: "both" }}
     >
       <div className="flex items-end justify-center leading-none mb-2">

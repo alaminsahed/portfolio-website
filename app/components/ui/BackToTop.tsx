@@ -18,7 +18,7 @@ const BackToTop = () => {
     <button
       onClick={scrollToTop}
       aria-label="Back to top"
-      className="fixed bottom-6 right-6 z-50 flex items-center justify-center w-10 h-10 rounded-full bg-slate-800 hover:bg-slate-700 active:bg-slate-900 dark:bg-slate-700 dark:hover:bg-slate-600 text-white shadow-lg transition-colors animate__animated animate__fadeIn animate__faster"
+      className="fixed bottom-6 right-6 z-50 flex items-center justify-center w-10 h-10 rounded-full bg-slate-800 hover:bg-slate-700 active:bg-slate-900 dark:bg-slate-700 dark:hover:bg-slate-600 text-white shadow-lg transition-colors animate-fade-in [animation-duration:0.5s]"
     >
       <svg
         xmlns="http://www.w3.org/2000/svg"
