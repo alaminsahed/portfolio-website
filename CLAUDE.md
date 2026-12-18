@@ -28,17 +28,17 @@ Rebrand Md. Al-Amin Sahed's personal portfolio into **one interactive, eye-catch
 
 ## 3. Tech decisions (decided — do not change without asking)
 
-| Area | Decision |
-|---|---|
-| Framework | Upgrade to latest stable Next.js + React 19 (do this first, as its own step) |
-| Styling | Tailwind CSS v4 (migrate from v3) + shadcn/ui as the base component layer |
-| Signature visuals | **Hairline** (`@lucasmarkes/hairline`) — isometric line figures that react to the pointer |
-| Extra sections | Free, open-source shadcn-compatible components (e.g. **Magic UI**), installed through the shadcn CLI/MCP. At most 3 in total (hero background, project bento/expandable cards, maybe contact). Check each component's license (MIT or similar). |
-| Paid services | **None.** No paid services, no API keys, no paid tiers. Free + open-source only (Formspree's existing free form and Vercel Hobby stay as they are). |
-| Motion | `motion` (Framer Motion) for expand/collapse, reveals and layout transitions |
-| Icons | One library only: `lucide-react` |
-| NOT used | Astryx (it's an app/admin design system and would make the site look like an internal tool) |
-| Hosting | Vercel (existing project); work on the `rebrand` branch so each push gets a preview URL |
+| Area              | Decision                                                                                                                                                                                                                                        |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Framework         | Upgrade to latest stable Next.js + React 19 (do this first, as its own step)                                                                                                                                                                    |
+| Styling           | Tailwind CSS v4 (migrate from v3) + shadcn/ui as the base component layer                                                                                                                                                                       |
+| Signature visuals | **Hairline** (`@lucasmarkes/hairline`) — isometric line figures that react to the pointer                                                                                                                                                       |
+| Extra sections    | Free, open-source shadcn-compatible components (e.g. **Magic UI**), installed through the shadcn CLI/MCP. At most 3 in total (hero background, project bento/expandable cards, maybe contact). Check each component's license (MIT or similar). |
+| Paid services     | **None.** No paid services, no API keys, no paid tiers. Free + open-source only (Formspree's existing free form and Vercel Hobby stay as they are).                                                                                             |
+| Motion            | `motion` (Framer Motion) for expand/collapse, reveals and layout transitions                                                                                                                                                                    |
+| Icons             | One library only: `lucide-react`                                                                                                                                                                                                                |
+| NOT used          | Astryx (it's an app/admin design system and would make the site look like an internal tool)                                                                                                                                                     |
+| Hosting           | Vercel (existing project); work on the `rebrand` branch so each push gets a preview URL                                                                                                                                                         |
 
 ## 4. Design direction
 
@@ -46,6 +46,7 @@ Use the `frontend-design` skill for design decisions. Default concept unless Sah
 
 **"Control room."** Sahed builds fintech dashboards and runs 24/7 production monitoring for a
 bank-critical payment system, so the site can feel like a calm, precise operations console:
+
 - Dark first (near-black `#08090a`, which is Hairline's built-in dark plate) with a light mode
 - One accent colour, used sparingly for status and live moments (avoid purple/blue gradients)
 - A distinctive display typeface + clean UI sans + monospace for small labels and data
@@ -74,15 +75,15 @@ and let Sahed choose.
 
 ### Hairline figure mapping
 
-| Section / project | Figure | Why |
-|---|---|---|
-| Hero | `Terminal` | Developer identity; rows lift as the pointer moves |
-| NPSB SaaS Admin Dashboard | `Relay` | A path lights hop by hop through a hub, like a transaction routing between banks |
-| Heidelberg Materials logistics | `Slow` | Crates riding a belt through a gate, like trucks through the plant gate |
-| CEO360 analytics dashboard | `Plot` | Chart tabs that lift as the pointer moves |
-| SMS Fraud Detection | `Padlock` or `Vault` | Security and blocking |
-| Production & reliability (SRE) | `Cabinet` | A rack of blades, like servers |
-| Karigor AI | `Hub` | Many channels around one hub |
+| Section / project              | Figure               | Why                                                                              |
+| ------------------------------ | -------------------- | -------------------------------------------------------------------------------- |
+| Hero                           | `Terminal`           | Developer identity; rows lift as the pointer moves                               |
+| NPSB SaaS Admin Dashboard      | `Relay`              | A path lights hop by hop through a hub, like a transaction routing between banks |
+| Heidelberg Materials logistics | `Slow`               | Crates riding a belt through a gate, like trucks through the plant gate          |
+| CEO360 analytics dashboard     | `Plot`               | Chart tabs that lift as the pointer moves                                        |
+| SMS Fraud Detection            | `Padlock` or `Vault` | Security and blocking                                                            |
+| Production & reliability (SRE) | `Cabinet`            | A rack of blades, like servers                                                   |
+| Karigor AI                     | `Hub`                | Many channels around one hub                                                     |
 
 Rules: one figure per featured project, at most about 6 on the page. Set `--hairline-plate` to the
 section background in light mode. Never use a figure as decoration in dense text areas.
@@ -90,10 +91,12 @@ section background in light mode. Never use a figure as decoration in dense text
 ## 6. Content rules
 
 **Sources, in order of priority:**
+
 1. Facts in section 7 below (from Sahed directly)
 2. Existing content in `utils/data/*.ts` and components
 
 **Writing style:**
+
 - Lead with outcomes and scope, then the tech. Short sentences, active voice.
 - Summary layer: 1 line per project. Details layer: may reuse the existing long descriptions,
   but tighten them; they are currently very long.
@@ -108,6 +111,7 @@ section background in light mode. Never use a figure as decoration in dense text
 ## 7. Facts from Sahed (use these; correct the site where it disagrees, but flag every change)
 
 **Identity**
+
 - Md. Al-Amin Sahed (goes by Sahed), Dhaka, Bangladesh
 - Senior Frontend Engineer at SSL Wireless (promoted to Senior in January 2026; joined December
   2023). Official HR designation: Senior Software Specialist, Engineering. → ASK which title to
@@ -118,6 +122,7 @@ section background in light mode. Never use a figure as decoration in dense text
 - LinkedIn: https://www.linkedin.com/in/md-al-amin-sahed/ · GitHub: https://github.com/alaminsahed
 
 **Experience (verify against site)**
+
 - SSL Wireless — Dec 2023 – present (Software Engineer → Senior from Jan 2026)
 - SVAM Bangladesh Pvt. Ltd. (official employer name; Solutions department) — Software Engineer,
   Jun 2022 – Nov 2023. → The site says "SVAM International Inc., July 2022". FLAG.
@@ -125,6 +130,7 @@ section background in light mode. Never use a figure as decoration in dense text
   says "In production since 2020". FLAG.
 
 **Stack**
+
 - Primary: React, Next.js, TypeScript, Redux, TanStack Query, Ant Design, Tailwind CSS
 - Working knowledge: Node.js, NestJS (owns backend work in Node/NestJS), PostgreSQL, MySQL, Git,
   Vercel, Supabase
@@ -132,6 +138,7 @@ section background in light mode. Never use a figure as decoration in dense text
   still lists AngularJS/Bootstrap/Firebase as prominent. Update and regroup.
 
 **Work to add or strengthen**
+
 - **Production & reliability on NPSB (24/7, bank-critical):** production monitoring and alerting,
   incident response / on-call, transaction-failure debugging, deployment and release operations,
   log analysis and reporting. Also writing an SRE playbook and moving critical alerts to the
@@ -184,5 +191,68 @@ section background in light mode. Never use a figure as decoration in dense text
   buttons with `aria-expanded`
 - Hairline figures only run in client components; SSR shows the reserved 5:4 box (no layout shift)
 - No layout shift from fonts (use `next/font`)
-- Proper metadata: title, description, Open Graph image, JSON-LD `Person` schema
+- SEO done as in section 10
 - `npm run build` and `npm run lint` pass before every commit
+
+## 10. SEO
+
+Realistic goal: rank #1 for Sahed's name (all spellings), and show up for long-tail searches
+like "senior frontend engineer Dhaka", "React Next.js developer Bangladesh", "fintech dashboard
+frontend engineer". Everything here is free.
+
+### 10.1 Copy (use exactly unless Sahed changes the job title)
+
+- **Title (homepage):** `Al-Amin Sahed — Senior Frontend Engineer | React & Next.js`
+- **Title template (other pages):** `%s — Al-Amin Sahed`
+- **Meta description:** `Senior Frontend Engineer in Dhaka building fintech, banking and ERP
+dashboards with React, Next.js and TypeScript. 5+ years shipping production software.`
+- **H1 (one per page):** Sahed's full name, `Md. Al-Amin Sahed`, with the role directly beneath it
+- **Open Graph / Twitter:** same title and description; `og:type` = `profile`
+- **Name variants to appear naturally in visible text at least once:** "Md. Al-Amin Sahed",
+  "Al-Amin Sahed", "Sahed"
+- Section headings should be descriptive, not cute: "Featured work", "Production & reliability",
+  "Experience", "Skills", not "Stuff I've built"
+
+### 10.2 Technical
+
+- Use the Next.js Metadata API in `app/layout.tsx`: `metadataBase` (live URL), `title`
+  (default + template), `description`, `alternates.canonical`, `openGraph`, `twitter`
+  (`summary_large_image`), `authors`, `creator`, `robots`
+- `app/opengraph-image.tsx`: generated with `next/og` (1200×630), name + role + the site's
+  visual style. Free, no external service.
+- `app/sitemap.ts` and `app/robots.ts` (allow all, point to the sitemap)
+- `app/icon.png` / `apple-icon.png` from the existing logo; `app/manifest.ts`
+- **JSON-LD** in the layout (`<script type="application/ld+json">`): a `Person` with
+  `name: "Md. Al-Amin Sahed"`, `alternateName: ["Al-Amin Sahed", "Sahed"]`,
+  `jobTitle`, `worksFor: { Organization: "SSL Wireless", url: "https://sslwireless.com/" }`,
+  `alumniOf: { CollegeOrUniversity: "Southeast University" }`,
+  `address: { addressLocality: "Dhaka", addressCountry: "BD" }`,
+  `knowsAbout: ["React", "Next.js", "TypeScript", "NestJS", "Fintech", "Payment systems",
+"Site reliability engineering"]`,
+  `sameAs: [LinkedIn, GitHub, "https://sahedthought.hashnode.dev"]`. Plus a `WebSite` node.
+  Don't include a phone number or street address.
+- **Expandable "More details" content must be in the HTML on first load** (rendered but
+  visually collapsed, e.g. `<details>`/`hidden` or CSS height animation), never fetched or
+  mounted only on click. Otherwise Google can't index the most detailed content.
+- Semantic HTML: `<header>`, `<main>`, `<section aria-labelledby>`, `<article>` per project,
+  `<nav>`, `<footer>`; heading levels in order (h1 → h2 → h3)
+- Every image has meaningful `alt`; every Hairline figure gets a meaningful `label`
+  (e.g. "Animated diagram of a payment routing through a hub")
+- `public/llms.txt`: a plain-text summary for AI search tools (who Sahed is, role, stack,
+  featured projects with one line each, links)
+- Core Web Vitals: LCP element is text (the H1), not an animation; no layout shift; JS for
+  figures loads after first paint
+- `lang="en"` on `<html>`
+
+### 10.3 Optional (recommended): case-study pages
+
+Each featured project also gets its own page at `/work/[slug]` (statically generated) with
+its own title/description, e.g. `NPSB Admin Dashboard — Banking Payment Platform | Case Study`.
+The homepage card keeps its summary + "More details"; add a "Read the full case study" link.
+More indexable pages = more long-tail search traffic. Add them to the sitemap. Ask Sahed first.
+
+### 10.4 Off-site (Sahed does these manually; list them in the final summary)
+
+- Google Search Console (free): verify the site with the HTML meta tag, submit `/sitemap.xml`
+- Put the portfolio URL in the LinkedIn "Website" field, GitHub profile, and Hashnode profile
+- Add the portfolio link to the README of the most visible GitHub repos
